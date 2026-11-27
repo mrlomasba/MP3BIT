@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-27T05:16:55+00:00",
- "count": 32,
+ "generated": "2026-11-27T05:20:19+00:00",
+ "count": 33,
  "tracks": [
   {
    "id": "c13f93b59401",
@@ -16,6 +16,15 @@
    "title": "amor, cómo ESTÁS___",
    "duration": 213.1,
    "size": 3447051
+  },
+  {
+   "id": "cfcef8dc55be",
+   "file": "music/BLESSD ❌ ANUEL AA CAPCANA COCOA Video Oficial [youaretube.com].mp3",
+   "title": "BLESSD ❌ ANUEL AA | CAPCANA COCOA (Video Oficial)",
+   "artist": "SIEMPRE BLESSD 💙",
+   "duration": 246.2,
+   "size": 10158988,
+   "cover": "covers/541bd70d63f8a0c4.jpg"
   },
   {
    "id": "ff35c26b9962",
