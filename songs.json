@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T07:29:42+00:00",
- "count": 34,
+ "generated": "2026-12-06T05:33:57+00:00",
+ "count": 37,
  "tracks": [
   {
    "id": "c13f93b59401",
@@ -50,6 +50,15 @@
    "artist": "Cosculluela x Arcangel x Mueka x Jungl",
    "duration": 306.5,
    "size": 4958124
+  },
+  {
+   "id": "daeef31d2a9d",
+   "file": "music/Cosculluela - Hola Beba Audio Oficial [youaretube.com].mp3",
+   "title": "Cosculluela - Hola Beba [Audio Oficial]",
+   "artist": "Cosculluela El Principe",
+   "duration": 279.6,
+   "size": 11204928,
+   "cover": "covers/0ca0ee58ae627b5e.jpg"
   },
   {
    "id": "392fcdaf4148",
@@ -105,6 +114,15 @@
    "title": "Es Hora",
    "duration": 219.6,
    "size": 3552184
+  },
+  {
+   "id": "e74d252e4d14",
+   "file": "music/Galindo Again YOVNGCHIMI - Negociando Con Sony Video Oficial [youaretube.com].mp3",
+   "title": "Galindo Again & YOVNGCHIMI - Negociando Con Sony [Video Oficial]",
+   "artist": "La Familia Nunca Muere",
+   "duration": 153.3,
+   "size": 6145083,
+   "cover": "covers/7c341763c72178d5.jpg"
   },
   {
    "id": "2c07610de961",
@@ -268,6 +286,15 @@
    "artist": "YOVNGCHIMI",
    "duration": 463.2,
    "size": 18526210
+  },
+  {
+   "id": "b0ef70ebc745",
+   "file": "music/YOVNGMANOTA - QUE VAS HACER Video Oficial [youaretube.com].mp3",
+   "title": "YOVNGMANOTA - QUE VAS HACER (Video Oficial)",
+   "artist": "YOVNGMANOTA",
+   "duration": 168.8,
+   "size": 6973420,
+   "cover": "covers/6329e0664717374e.jpg"
   }
  ]
 }
