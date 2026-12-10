@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T05:33:57+00:00",
- "count": 37,
+ "generated": "2026-12-10T23:41:33+00:00",
+ "count": 39,
  "tracks": [
   {
    "id": "c13f93b59401",
@@ -25,6 +25,15 @@
    "duration": 269.7,
    "size": 11030228,
    "cover": "covers/a9cf58743f6bbf33.jpg"
+  },
+  {
+   "id": "d1e7f724baaa",
+   "file": "music/Anuel AA ft Cosculluela Chris Jedi LOS DIABLOS Visualizer R.H.L.M 2 [youaretube.com].mp3",
+   "title": "Anuel AA ft Cosculluela, Chris Jedi | LOS DIABLOS ( Visualizer ) | R.H.L.M 2",
+   "artist": "Anuel AA",
+   "duration": 280.1,
+   "size": 11446916,
+   "cover": "covers/7cffd0e9214ed44f.jpg"
   },
   {
    "id": "cfcef8dc55be",
@@ -278,6 +287,15 @@
    "artist": "BABY GLOCK OFFICIAL VIDEO 🗡🎯",
    "duration": 182.5,
    "size": 2952674
+  },
+  {
+   "id": "ae8ac47e27e4",
+   "file": "music/YOVNGCHIMI - Brick w DJ Drama Visualizer [youaretube.com].mp3",
+   "title": "YOVNGCHIMI - Brick w/ DJ Drama (Visualizer)",
+   "artist": "YOVNGCHIMI",
+   "duration": 135.7,
+   "size": 5621466,
+   "cover": "covers/8b23737e47c91f9b.jpg"
   },
   {
    "id": "6f1cf80f61f5",
