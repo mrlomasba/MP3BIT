@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T23:41:33+00:00",
- "count": 39,
+ "generated": "2026-12-11T01:20:51+00:00",
+ "count": 40,
  "tracks": [
   {
    "id": "c13f93b59401",
@@ -59,6 +59,15 @@
    "artist": "Cosculluela x Arcangel x Mueka x Jungl",
    "duration": 306.5,
    "size": 4958124
+  },
+  {
+   "id": "316a93f8e64a",
+   "file": "music/Cosculluela - BLACK OPS [youaretube.com].mp3",
+   "title": "Cosculluela - BLACK OPS",
+   "artist": "Cosculluela El Principe",
+   "duration": 259.6,
+   "size": 10462420,
+   "cover": "covers/335da1c127dc516d.jpg"
   },
   {
    "id": "daeef31d2a9d",
